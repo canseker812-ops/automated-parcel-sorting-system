@@ -1,0 +1,6 @@
+﻿target/
+.idea/
+*.bak
+*.log
+.DS_Store
+Thumbs.db
