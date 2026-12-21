@@ -1,0 +1,16 @@
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\exception\InvalidParcelException.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\Main.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\model\City.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\model\Parcel.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\model\RejectedParcel.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\model\SortingGate.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\service\QueueManager.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\service\SortingService.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\ui\ConsolePanel.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\ui\ConveyorPanel.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\ui\GatesPanel.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\ui\MainFrame.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\ui\ParcelEntryPanel.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\ui\ReportPanel.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\ui\SwingMain.java
+C:\Users\Gebisis\Desktop\kargo-merkezi\src\main\java\com\kargo\ui\UiTheme.java
