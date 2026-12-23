@@ -8,7 +8,7 @@ JDK 17 ve Maven kurulu bir bilgisayarda depo kökünden çalıştırın.
 
 ```shell
 mvn clean test
-java -cp target/classes com.kargo.ui.SwingMain
+mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=com.kargo.ui.SwingMain"
 ```
 
 Grafik arayüzü için masaüstü oturumu gerekir.
