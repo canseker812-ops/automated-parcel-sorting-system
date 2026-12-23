@@ -23,3 +23,9 @@ Grafik arayüzü için masaüstü oturumu gerekir.
 | [Testler](src/test/java/com/kargo/service/) | Kuyruk ve ayrıştırma servislerinin kontrolü |
 
 [Proje sunumunu indir](docs/Kargo_Merkezi_Proje_Sunumu.pptx)
+
+## Konsol ve testler
+
+Grafik arayüzü olmadan çalışmak için derlemeden sonra `java -cp target/classes com.kargo.Main` komutunu kullanın. [Konsol](src/main/java/com/kargo/Main.java) ve [Swing](src/main/java/com/kargo/ui/SwingMain.java) ayrı giriş noktalarıdır.
+
+[Test kapsamını inceleyin](docs/tests.md).
